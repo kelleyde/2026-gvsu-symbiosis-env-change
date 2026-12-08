@@ -1,0 +1,8 @@
+{
+  "shared": {
+    "tasks": [
+      {"name": "NOT", "value": 4, "reward_mode": "add"},
+      {"name": "NAND", "value": 4, "reward_mode": "add"}
+    ]
+  }
+}
