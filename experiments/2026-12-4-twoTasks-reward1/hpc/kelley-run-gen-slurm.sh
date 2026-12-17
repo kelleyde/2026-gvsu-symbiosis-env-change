@@ -2,7 +2,7 @@
 
 # source job-info.sh
 REPLICATES=10
-EXP_SLUG=2026-12-4-twoTask-reward1
+EXP_SLUG=2026-12-4-twoTasks-reward1
 SEED_OFFSET=10000
 JOB_TIME=16:00:00
 JOB_MEM=8G
